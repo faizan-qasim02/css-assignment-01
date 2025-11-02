@@ -1,0 +1,41 @@
+/* Header styling */
+h1 {
+  color: blue;
+  background-color: dodgerblue;
+  padding: 10px;
+}
+
+/* Base paragraph style */
+p {
+  font-size: 18px;
+}
+
+/* Purple intro text */
+.intro {
+  color: purple;
+}
+
+/* Highlighted yellow + orange paragraph */
+.highlight {
+  background-color: yellow;
+  color: orange;
+  transition: 0.3s;
+}
+
+/* Green paragraph */
+.plain {
+  background-color: lightgreen;
+  color: black;
+  transition: 0.3s;
+}
+
+/* Hover Effects */
+.highlight:hover {
+  background-color: gold;
+  color: red;
+}
+
+.plain:hover {
+  background-color: mediumseagreen;
+  color: white;
+}
